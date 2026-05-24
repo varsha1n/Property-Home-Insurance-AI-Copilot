@@ -1,0 +1,21 @@
+{
+  "user_id": "user_001",
+
+  "claim_history": [
+    {
+      "claim_id": "CLM1001",
+      "claim_type": "roof damage",
+      "status": "under review",
+      "estimated_cost": "$12,000"
+    }
+  ],
+
+  "recent_queries": [
+    "Is storm damage covered?"
+  ],
+
+  "tool_usage": [
+    "damage_estimator",
+    "contractor_lookup"
+  ]
+}

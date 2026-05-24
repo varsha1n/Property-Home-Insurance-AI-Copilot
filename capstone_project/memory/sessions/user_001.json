@@ -1,0 +1,14 @@
+{
+    "user_id": "user_001",
+    "claim_history": [],
+    "recent_queries": [
+        "health insurance claim waiting period",
+        "health insurance claim waiting period",
+        "health insurance claim waiting period"
+    ],
+    "tool_usage": [
+        "damage_estimator",
+        "damage_estimator",
+        "damage_estimator"
+    ]
+}

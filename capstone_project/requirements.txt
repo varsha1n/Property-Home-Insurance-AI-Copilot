@@ -1,0 +1,8 @@
+streamlit
+graphviz
+huggingface-hub
+langchain
+python-dotenv
+faiss-cpu
+sentence-transformers
+pillow
